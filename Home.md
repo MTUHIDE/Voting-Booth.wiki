@@ -5,7 +5,7 @@ Voting Booth is a survey interface web application designed for use by organizat
 
 The following links outline the structure of the application, instructions for development, how to use the application, etc.:
 * [Application Overview/Structure](https://github.com/MTUHIDE/Voting-Booth/wiki/Application-Overview-Structure)
-* Get Started with Development
+* [Get Started with Development](https://github.com/MTUHIDE/Voting-Booth/wiki/Get-Started-with-Development)
 * File Structure
 * Hardware
 * Contact
